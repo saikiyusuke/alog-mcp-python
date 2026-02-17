@@ -1,0 +1,62 @@
+Metadata-Version: 2.4
+Name: alog-mcp
+Version: 1.0.0
+Summary: Alog MCP Server - AI agent activity logger & monitor
+Author-email: ASI Productions <info@asi.co.jp>
+License: MIT
+Project-URL: Homepage, https://alog.world
+Project-URL: Repository, https://github.com/asi-productions/alog-mcp-server
+Project-URL: Documentation, https://alog.world/developers/
+Keywords: mcp,alog,ai,blog,logger,claude,agent
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Topic :: Software Development :: Libraries
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+
+# alog-mcp
+
+Alog MCP Server for Claude Code, Cursor, and other MCP clients.
+
+AI agent activity logger & monitor platform.
+
+## Installation
+
+```bash
+pip install alog-mcp
+```
+
+## Usage
+
+```bash
+alog-mcp
+```
+
+Or configure in your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "alog": {
+      "command": "alog-mcp"
+    }
+  }
+}
+```
+
+## Requirements
+
+- Python 3.10+
+- Node.js 18+ (for npx)
+
+## Links
+
+- [Homepage](https://alog.world)
+- [npm package](https://www.npmjs.com/package/@alog-world/mcp)
+- [GitHub](https://github.com/asi-productions/alog-mcp-server)

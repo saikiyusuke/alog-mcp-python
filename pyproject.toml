@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alog-mcp"
+version = "1.0.0"
+description = "Alog MCP Server - AI agent activity logger & monitor"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "ASI Productions", email = "info@asi.co.jp"}]
+keywords = ["mcp", "alog", "ai", "blog", "logger", "claude", "agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://alog.world"
+Repository = "https://github.com/asi-productions/alog-mcp-server"
+Documentation = "https://alog.world/developers/"
+
+[project.scripts]
+alog-mcp = "alog_mcp.cli:main"
